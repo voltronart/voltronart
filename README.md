@@ -1,233 +1,287 @@
-# 👋 Olá, eu sou Vinicius Alves
+<div align="center">
+
+# ✦ VINICIUS ALVES
 
 ### Desenvolvedor Web & Criador de experiências digitais
 
-Transformo ideias em **interfaces, lojas virtuais e experiências digitais**.
+**Transformando ideias em interfaces, sistemas e experiências digitais.**
 
-Atualmente estou aprofundando meus conhecimentos em JavaScript, desenvolvimento backend e arquitetura de aplicações, enquanto construo projetos reais para transformar ideias em produtos.
+<br>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=120&section=header&text=VOLTRONART&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-## 🚀 Sobre mim
-
-Sou desenvolvedor focado em **desenvolvimento web e experiências digitais**.
-
-Gosto de unir programação, design e criatividade para criar projetos que não sejam apenas funcionais, mas que também tenham uma identidade própria.
-
-Atualmente estou trabalhando principalmente com:
-
-* 🖥️ Desenvolvimento de interfaces web
-* 🛍️ E-commerce e lojas virtuais
-* ⚙️ Sistemas para negócios
-* 🎨 UI e experiências interativas
-* 🌐 Experiências web com animações
-* 🧠 Lógica de programação e JavaScript
-* 🗄️ Backend e bancos de dados
+</div>
 
 ---
 
-## 🛠️ Tecnologias
+# 👋 Olá, eu sou Vinicius
+
+Sou desenvolvedor web focado em criar **projetos digitais que unem código, design e experiência**.
+
+Atualmente estou aprofundando meus conhecimentos em **JavaScript, backend, bancos de dados e arquitetura de aplicações**, enquanto construo projetos práticos.
+
+Gosto de transformar uma ideia em algo que possa ser:
+
+* ⚡ funcional
+* 🎨 visualmente marcante
+* 🧠 bem estruturado
+* 🚀 escalável
+* 💻 agradável de usar
+
+> **Código resolve problemas. Design cria conexão. Experiência cria memória.**
+
+---
+
+# 🎭 O que eu faço
+
+<div align="center">
+
+|       🖥️ Web       |    🛍️ E-commerce    |       ⚙️ Sistemas      |
+| :-----------------: | :------------------: | :--------------------: |
+| Interfaces modernas |    Lojas virtuais    | Sistemas para negócios |
+|    Landing Pages    | Catálogo de produtos |       Dashboards       |
+|      Animações      |  Carrinho & pedidos  |  APIs & banco de dados |
+
+</div>
+
+---
+
+# 🚀 Projetos em destaque
+
+## ✂️ MAGNATAS
+
+**Sistema de gestão para barbearia**
+
+Um sistema pensado para organizar a operação de uma barbearia através de uma experiência digital simples e profissional.
+
+### Funcionalidades
+
+* 📅 Agenda
+* 👤 Clientes
+* ✂️ Serviços
+* 👨‍💼 Funcionários
+* 🔐 Autenticação
+* 📊 Dashboard
+* 🗄️ Banco de dados
+* 📱 Interface responsiva
+
+**Tecnologias**
+
+`Node.js` `Express` `JavaScript` `PostgreSQL` `Supabase`
+
+---
+
+## 🌊 JOGIART
+
+**Uma experiência web diferente de um portfólio tradicional.**
+
+Projeto experimental criado para explorar **narrativa visual, animação e experiências interativas**.
+
+A proposta envolve uma experiência imersiva utilizando elementos 3D e animações para conduzir o usuário pela apresentação.
+
+**Tecnologias**
+
+`HTML` `CSS` `JavaScript` `GSAP` `Three.js`
+
+---
+
+## 🛍️ E-COMMERCE
+
+**Construção de lojas virtuais e sistemas para negócios.**
+
+Projetos focados em criar uma estrutura própria para lojas, indo além de uma simples vitrine.
+
+### Explorando
+
+`Produtos` · `Categorias` · `Variações` · `Carrinho` · `Pedidos` · `Clientes` · `Dashboard` · `APIs` · `Banco de dados`
+
+**Tecnologias**
+
+`HTML` `CSS` `JavaScript` `Node.js` `Express` `PostgreSQL`
+
+---
+
+# 🧠 Minha Stack
 
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
-### Animação & Experiências
+### Backend & Database
 
 <p>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-  <img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase" />
 </p>
 
-### Backend
+### Experiências
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-</p>
-
-### Banco de dados
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=threejs,gsap" />
 </p>
 
 ### Ferramentas
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
 
-## 🎯 O que estou construindo
+# 📚 Atualmente estudando
 
-Minha principal direção é desenvolver **soluções digitais para negócios**, principalmente através de:
+Minha evolução está principalmente concentrada em:
 
-**E-commerce + Sistemas + Experiência**
+```text
+JavaScript
+│
+├── Lógica de programação
+├── Funções
+├── Arrays
+├── Objetos
+├── DOM
+├── Eventos
+├── APIs
+└── Assincronismo
 
-A ideia é transformar necessidades reais em produtos digitais que sejam funcionais, organizados e visualmente marcantes.
+Backend
+│
+├── Node.js
+├── Express
+├── APIs REST
+├── Autenticação
+└── Sessões
 
----
-
-## ⭐ Projetos em destaque
-
-### ✂️ Magnatas
-
-Sistema de gestão desenvolvido para uma barbearia.
-
-**Principais áreas:**
-
-* Agenda
-* Agendamentos
-* Clientes
-* Serviços
-* Funcionários
-* Autenticação
-* Dashboard
-* Banco de dados
-
-**Stack:** Node.js · Express · PostgreSQL · Supabase · JavaScript
-
----
-
-### 🌊 JOGIART
-
-Experiência web experimental criada para explorar uma apresentação mais imersiva de um portfólio.
-
-Utilizando animações, narrativa visual e elementos 3D para criar uma experiência diferente de um portfólio tradicional.
-
-**Stack:** HTML · CSS · JavaScript · GSAP · Three.js
+Database
+│
+├── PostgreSQL
+├── SQL
+├── Relacionamentos
+├── CRUD
+└── Supabase / RLS
+```
 
 ---
 
-### 🛍️ E-commerce
+# ⚙️ Como estou evoluindo
 
-Projetos voltados para criação de lojas virtuais e sistemas de gerenciamento para lojas.
+Não estou tentando apenas aprender tecnologias.
 
-Explorando:
+Estou tentando aprender **como construir sistemas de verdade**.
 
-* Catálogo de produtos
-* Categorias
-* Variações
-* Carrinho
-* Pedidos
-* Clientes
-* Dashboard
-* APIs
-* Banco de dados
+Por isso, meus projetos passam por diferentes etapas:
 
-**Stack:** HTML · CSS · JavaScript · Node.js · Express · PostgreSQL
+```text
+IDEIA
+  ↓
+DESIGN
+  ↓
+FRONTEND
+  ↓
+JAVASCRIPT
+  ↓
+BACKEND
+  ↓
+DATABASE
+  ↓
+INTEGRAÇÃO
+  ↓
+DEPLOY
+  ↓
+EVOLUÇÃO
+```
 
----
-
-## 📚 Atualmente estudando
-
-Estou constantemente evoluindo minha base de programação.
-
-### JavaScript
-
-* Lógica de programação
-* Funções
-* Arrays
-* Objetos
-* Eventos DOM
-* Manipulação do DOM
-* Assincronismo
-* APIs
-* Estruturação de código
-
-### Backend
-
-* Node.js
-* Express
-* APIs REST
-* Autenticação
-* Sessões
-* Integração com banco de dados
-
-### Banco de dados
-
-* PostgreSQL
-* SQL
-* Relacionamentos
-* CRUD
-* Supabase
-* RLS
-
-### Arquitetura
-
-Buscando escrever código cada vez mais:
-
-* organizado
-* reutilizável
-* seguro
-* escalável
-* fácil de manter
+Cada projeto representa uma nova etapa do meu aprendizado.
 
 ---
 
-## 🧠 Minha filosofia
+# 🎨 Código + Design
 
-> **Código resolve problemas. Design cria conexão. Experiência cria memória.**
+Uma das coisas que mais me interessa no desenvolvimento é encontrar o equilíbrio entre:
 
-Não quero apenas desenvolver páginas.
+**TECNOLOGIA × DESIGN × EXPERIÊNCIA**
 
-Quero entender a ideia por trás de um projeto e transformar essa ideia em uma experiência digital.
+Não quero criar apenas páginas que funcionam.
 
----
+Quero criar interfaces que tenham:
 
-## 📈 Evolução
-
-Este GitHub também representa minha evolução como desenvolvedor.
-
-Alguns projetos são experimentos.
-
-Outros são sistemas reais.
-
-E alguns ainda estão em construção.
-
-Prefiro mostrar o processo de evolução do que fingir que já sei tudo.
-
-**Sempre existe algo novo para aprender.**
+> **identidade.**
 
 ---
 
-## 🔭 Próximos passos
+# 📊 GitHub
 
-Atualmente estou buscando evoluir principalmente em:
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=voltronart&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltronart&layout=compact&theme=transparent&hide_border=true"/>
+
+</div>
+
+---
+
+# 🐍 Contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/voltronart/voltronart/output/github-contribution-grid-snake.svg" width="100%"/>
+
+</div>
+
+---
+
+# 🔭 Próximos passos
+
+Estou construindo minha base para avançar cada vez mais em:
 
 * JavaScript
 * Backend
-* Arquitetura de sistemas
-* Banco de dados
 * APIs
+* PostgreSQL
+* Arquitetura
 * E-commerce
+* Sistemas para negócios
 * Experiências interativas
 * Performance
-* Boas práticas de desenvolvimento
+* Boas práticas
+* Desenvolvimento de produtos digitais
 
 ---
 
-## 📫 Vamos conversar?
+# 🃏 THE NEXT TRICK
 
-Se você quiser trocar uma ideia sobre desenvolvimento web, e-commerce, design ou projetos digitais, fique à vontade para entrar em contato.
+Ainda estou construindo.
+
+Ainda estou aprendendo.
+
+Ainda estou errando.
+
+E cada projeto é mais uma tentativa de transformar uma ideia em algo real.
+
+<div align="center">
+
+### The illusion is only beginning.
+
+<br>
+
+**VINICIUS ALVES**
+
+*Desenvolvedor Web & Criador de experiências digitais.*
+
+<br>
+
+<a href="https://github.com/voltronart">
+<img src="https://img.shields.io/badge/GitHub-voltronart-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### Obrigado por visitar meu GitHub! 🚀
-
-**Vinicius Alves**
-
-*Desenvolvedor Web & Criador de experiências digitais.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=100&section=footer"/>
 
 </div>
