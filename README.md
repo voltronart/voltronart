@@ -1,280 +1,360 @@
 <div align="center">
 
-# ✦ VINICIUS ALVES
-
-### Desenvolvedor Web & Criador de experiências digitais
-
-**Transformando ideias em interfaces, sistemas e experiências digitais.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:020617,100:0f172a&height=240&section=header&text=VOLTRONART&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=DIGITAL%20COMMAND%20CENTER&descSize=17&descAlignY=62&descColor=94a3b8" width="100%"/>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=120&section=header&text=VOLTRONART&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+# `◉ SYSTEM ONLINE`
+
+### VINICIUS ALVES
+
+**WEB DEVELOPER · DIGITAL CREATOR**
+
+`EXPLORING THE WEB. BUILDING THE FUTURE.`
+
+<br>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-0f172a?style=for-the-badge&labelColor=020617&color=334155"/>
+<img src="https://img.shields.io/badge/SECTOR-WEB-0f172a?style=for-the-badge&labelColor=020617&color=334155"/>
+<img src="https://img.shields.io/badge/MISSION-BUILD-0f172a?style=for-the-badge&labelColor=020617&color=334155"/>
 
 </div>
 
 ---
 
-# 👋 Olá, eu sou Vinicius
-
-Sou desenvolvedor web focado em criar **projetos digitais que unem código, design e experiência**.
-
-Atualmente estou aprofundando meus conhecimentos em **JavaScript, backend, bancos de dados e arquitetura de aplicações**, enquanto construo projetos práticos.
-
-Gosto de transformar uma ideia em algo que possa ser:
-
-* ⚡ funcional
-* 🎨 visualmente marcante
-* 🧠 bem estruturado
-* 🚀 escalável
-* 💻 agradável de usar
-
-> **Código resolve problemas. Design cria conexão. Experiência cria memória.**
-
----
-
-# 🎭 O que eu faço
+# `01 // IDENTITY`
 
 <div align="center">
 
-|       🖥️ Web       |    🛍️ E-commerce    |       ⚙️ Sistemas      |
-| :-----------------: | :------------------: | :--------------------: |
-| Interfaces modernas |    Lojas virtuais    | Sistemas para negócios |
-|    Landing Pages    | Catálogo de produtos |       Dashboards       |
-|      Animações      |  Carrinho & pedidos  |  APIs & banco de dados |
+## 🛰️ WELCOME TO MY DIGITAL UNIVERSE
+
+</div>
+
+Sou **Vinicius Alves**, desenvolvedor web e criador de experiências digitais.
+
+Construo projetos que combinam:
+
+**código + design + tecnologia + experiência.**
+
+Meu foco atualmente está em transformar ideias em:
+
+```text
+┌──────────────────────────────────────────────┐
+│                                              │
+│       INTERFACES                             │
+│       E-COMMERCE                             │
+│       WEB SYSTEMS                            │
+│       DIGITAL PRODUCTS                       │
+│       INTERACTIVE EXPERIENCES                │
+│                                              │
+└──────────────────────────────────────────────┘
+```
+
+Não quero apenas aprender tecnologias.
+
+Quero aprender **como transformar uma ideia em um produto real.**
+
+---
+
+# `02 // CURRENT MISSION`
+
+<div align="center">
+
+### `MISSION: BECOME A BETTER BUILDER`
+
+</div>
+
+Neste momento estou concentrando minha evolução em:
+
+| AREA           | FOCUS                                      |
+| :------------- | :----------------------------------------- |
+| `JAVASCRIPT`   | Lógica, DOM, eventos, APIs e assincronismo |
+| `BACKEND`      | Node.js, Express e APIs REST               |
+| `DATABASE`     | PostgreSQL, SQL e Supabase                 |
+| `ARCHITECTURE` | Organização, segurança e escalabilidade    |
+| `E-COMMERCE`   | Lojas, produtos, pedidos e dashboards      |
+| `EXPERIENCE`   | GSAP, Three.js e interfaces interativas    |
+
+---
+
+# `03 // PROJECT DOCK`
+
+<div align="center">
+
+### 🚀 PROJECTS CURRENTLY IN ORBIT
 
 </div>
 
 ---
 
-# 🚀 Projetos em destaque
+## ✂️ `MAGNATAS`
 
-## ✂️ MAGNATAS
+### BARBERSHOP MANAGEMENT SYSTEM
 
-**Sistema de gestão para barbearia**
+Um sistema desenvolvido para transformar a operação de uma barbearia em uma experiência digital organizada.
 
-Um sistema pensado para organizar a operação de uma barbearia através de uma experiência digital simples e profissional.
+```text
+╭─────────────────────────────────────╮
+│              MODULES                │
+├─────────────────────────────────────┤
+│  AUTHENTICATION                     │
+│  APPOINTMENTS                       │
+│  CLIENTS                            │
+│  SERVICES                           │
+│  EMPLOYEES                          │
+│  DASHBOARD                          │
+│  DATABASE                            │
+╰─────────────────────────────────────╯
+```
 
-### Funcionalidades
-
-* 📅 Agenda
-* 👤 Clientes
-* ✂️ Serviços
-* 👨‍💼 Funcionários
-* 🔐 Autenticação
-* 📊 Dashboard
-* 🗄️ Banco de dados
-* 📱 Interface responsiva
-
-**Tecnologias**
+**STACK**
 
 `Node.js` `Express` `JavaScript` `PostgreSQL` `Supabase`
 
 ---
 
-## 🌊 JOGIART
+## 🌊 `JOGIART`
 
-**Uma experiência web diferente de um portfólio tradicional.**
+### IMMERSIVE DIGITAL EXPERIENCE
 
-Projeto experimental criado para explorar **narrativa visual, animação e experiências interativas**.
+Um laboratório experimental para explorar uma apresentação diferente de portfólio.
 
-A proposta envolve uma experiência imersiva utilizando elementos 3D e animações para conduzir o usuário pela apresentação.
-
-**Tecnologias**
-
-`HTML` `CSS` `JavaScript` `GSAP` `Three.js`
-
----
-
-## 🛍️ E-COMMERCE
-
-**Construção de lojas virtuais e sistemas para negócios.**
-
-Projetos focados em criar uma estrutura própria para lojas, indo além de uma simples vitrine.
-
-### Explorando
-
-`Produtos` · `Categorias` · `Variações` · `Carrinho` · `Pedidos` · `Clientes` · `Dashboard` · `APIs` · `Banco de dados`
-
-**Tecnologias**
-
-`HTML` `CSS` `JavaScript` `Node.js` `Express` `PostgreSQL`
-
----
-
-# 🧠 Minha Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase" />
-</p>
-
-### Experiências
-
-<p>
-<img src="https://skillicons.dev/icons?i=threejs,gsap" />
-</p>
-
-### Ferramentas
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
----
-
-# 📚 Atualmente estudando
-
-Minha evolução está principalmente concentrada em:
+A experiência mistura:
 
 ```text
-JavaScript
+3D
 │
-├── Lógica de programação
-├── Funções
-├── Arrays
-├── Objetos
-├── DOM
-├── Eventos
-├── APIs
-└── Assincronismo
-
-Backend
-│
-├── Node.js
-├── Express
-├── APIs REST
-├── Autenticação
-└── Sessões
-
-Database
-│
-├── PostgreSQL
-├── SQL
-├── Relacionamentos
-├── CRUD
-└── Supabase / RLS
+├── CAMERA
+├── OCEAN
+├── LIGHT
+├── PORTAL
+├── SCROLL
+└── ANIMATION
 ```
 
+**STACK**
+
+`Three.js` `GSAP` `JavaScript` `HTML` `CSS`
+
 ---
 
-# ⚙️ Como estou evoluindo
+## 🛍️ `E-COMMERCE`
 
-Não estou tentando apenas aprender tecnologias.
+### DIGITAL COMMERCE SYSTEM
 
-Estou tentando aprender **como construir sistemas de verdade**.
-
-Por isso, meus projetos passam por diferentes etapas:
+Projetos voltados para criação de lojas virtuais e sistemas próprios para negócios.
 
 ```text
-IDEIA
-  ↓
-DESIGN
-  ↓
-FRONTEND
-  ↓
-JAVASCRIPT
-  ↓
-BACKEND
-  ↓
+PRODUCT
+   ↓
+VARIATION
+   ↓
+CART
+   ↓
+ORDER
+   ↓
+CUSTOMER
+   ↓
 DATABASE
-  ↓
-INTEGRAÇÃO
-  ↓
-DEPLOY
-  ↓
-EVOLUÇÃO
+   ↓
+DASHBOARD
 ```
 
-Cada projeto representa uma nova etapa do meu aprendizado.
+**STACK**
+
+`JavaScript` `Node.js` `Express` `PostgreSQL`
 
 ---
 
-# 🎨 Código + Design
-
-Uma das coisas que mais me interessa no desenvolvimento é encontrar o equilíbrio entre:
-
-**TECNOLOGIA × DESIGN × EXPERIÊNCIA**
-
-Não quero criar apenas páginas que funcionam.
-
-Quero criar interfaces que tenham:
-
-> **identidade.**
-
----
-
-# 📊 GitHub
+# `04 // TECHNOLOGY CORE`
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=voltronart&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true"/>
+### FRONTEND
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltronart&layout=compact&theme=transparent&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+<br><br>
+
+### BACKEND
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+<br><br>
+
+### DATABASE
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase" />
+
+<br><br>
+
+### INTERACTION
+
+<img src="https://skillicons.dev/icons?i=threejs,git" />
 
 </div>
 
 ---
 
-# 🐍 Contributions
+# `05 // COMMAND LOG`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/voltronart/voltronart/output/github-contribution-grid-snake.svg" width="100%"/>
-
-</div>
-
----
-
-# 🔭 Próximos passos
-
-Estou construindo minha base para avançar cada vez mais em:
-
-* JavaScript
-* Backend
-* APIs
-* PostgreSQL
-* Arquitetura
-* E-commerce
-* Sistemas para negócios
-* Experiências interativas
-* Performance
-* Boas práticas
-* Desenvolvimento de produtos digitais
-
----
-
-# 🃏 THE NEXT TRICK
-
-Ainda estou construindo.
-
-Ainda estou aprendendo.
-
-Ainda estou errando.
-
-E cada projeto é mais uma tentativa de transformar uma ideia em algo real.
-
-<div align="center">
-
-### The illusion is only beginning.
+### 📡 GITHUB TELEMETRY
 
 <br>
 
-**VINICIUS ALVES**
+<img src="https://github-readme-stats.vercel.app/api?username=voltronart&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true" height="170"/>
 
-*Desenvolvedor Web & Criador de experiências digitais.*
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltronart&layout=compact&hide_border=true&theme=transparent" height="170"/>
+
+</div>
+
+---
+
+# `06 // ACTIVITY SIGNAL`
+
+<div align="center">
+
+### `CONTRIBUTION TRANSMISSION`
+
+<img src="https://raw.githubusercontent.com/voltronart/voltronart/output/github-contribution-grid-snake.svg" width="100%"/>
+
+<br>
+
+`LOW SIGNAL` ───────────── `HIGH SIGNAL`
+
+<br><br>
+
+`◉ SYSTEM MONITORING ACTIVE`
+
+</div>
+
+---
+
+# `07 // DEVELOPMENT LOG`
+
+Minha evolução como desenvolvedor acontece através de projetos.
+
+Não escondo os bugs.
+
+Não escondo os erros.
+
+Não escondo o processo.
+
+```text
+               IDEA
+                │
+                ▼
+             DESIGN
+                │
+                ▼
+              CODE
+                │
+                ▼
+              BUG
+                │
+                ▼
+            DEBUGGING
+                │
+                ▼
+             LEARNING
+                │
+                ▼
+             SYSTEM
+                │
+                ▼
+           DEPLOYMENT
+                │
+                ▼
+             EVOLUTION
+```
+
+Cada erro encontrado é uma parte do sistema que passei a entender melhor.
+
+---
+
+# `08 // DESIGN PHILOSOPHY`
+
+<div align="center">
+
+### `CODE IS THE ENGINE.`
+
+### `DESIGN IS THE LANGUAGE.`
+
+### `EXPERIENCE IS THE DESTINATION.`
+
+</div>
+
+---
+
+# `09 // NEXT DESTINATION`
+
+```text
+CURRENT LOCATION
+──────────────────────────────
+
+WEB DEVELOPMENT
+
+             ↓
+
+JAVASCRIPT
+             ↓
+BACKEND
+             ↓
+DATABASE
+             ↓
+ARCHITECTURE
+             ↓
+DIGITAL PRODUCTS
+```
+
+### Próximas áreas de exploração
+
+* Advanced JavaScript
+* Backend
+* APIs
+* PostgreSQL
+* System Architecture
+* Authentication
+* Security
+* Performance
+* E-commerce
+* Interactive Web
+
+---
+
+# `10 // TRANSMISSION`
+
+<div align="center">
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║             TRANSMISSION RECEIVED            ║
+║                                              ║
+║                 VINICIUS                     ║
+║                                              ║
+║              VOLTRONART                      ║
+║                                              ║
+║        WEB DEVELOPER / CREATOR               ║
+║                                              ║
+║       THE JOURNEY IS NOT OVER.              ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
 
 <br>
 
 <a href="https://github.com/voltronart">
-<img src="https://img.shields.io/badge/GitHub-voltronart-000000?style=for-the-badge&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/ENTER%20THE%20COMMAND%20CENTER-000000?style=for-the-badge&logo=github&logoColor=white"/>
+
 </a>
+
+<br><br>
+
+`END OF TRANSMISSION`
 
 </div>
 
@@ -282,6 +362,6 @@ E cada projeto é mais uma tentativa de transformar uma ideia em algo real.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:000000&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:020617,100:000000&height=150&section=footer" width="100%"/>
 
 </div>
