@@ -1,43 +1,78 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:E62429&height=200&section=header&text=ALVES&fontSize=85&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=MEU%20UNIVERSO%20DE%20DESENVOLVIMENTO&descSize=15&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:542532,100:8B2635&height=190&section=header&text=VINICIUS%20ALVES&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=TECNOLOGIA%20%7C%20DESENVOLVIMENTO%20%7C%20INOVA%C3%87%C3%83O&descSize=13&descColor=FFFFFF&descAlignY=62" width="100%"/>
 
-# 🕷️ VINICIUS ALVES
+# VINICIUS ALVES
 
-**DESENVOLVEDOR WEB · CRIADOR DIGITAL**
+**DESENVOLVEDOR WEB | PROJETOS INDEPENDENTES**
 
-`CONSTRUINDO MEU PRÓPRIO UNIVERSO, UMA LINHA DE CÓDIGO POR VEZ.`
+Desenvolvimento de soluções digitais, aprendizado contínuo e inovação tecnológica.
+
+[![GitHub](https://img.shields.io/badge/GitHub-voltronart-181717?style=for-the-badge&logo=github)](https://github.com/voltronart)
+
+</div>
 
 ---
 
-### `TECNOLOGIAS`
+## PERFIL PROFISSIONAL
 
-**FRONT-END**
+Profissional com Ensino Médio completo e conhecimentos em desenvolvimento web, tecnologias digitais e construção de aplicações.
+
+Possuo experiência prática adquirida por meio de projetos independentes, envolvendo desenvolvimento de interfaces, implementação de funcionalidades, integração com bancos de dados e criação de soluções digitais.
+
+Busco aprimoramento contínuo, valorizando o raciocínio lógico, a organização, a autonomia e a capacidade de resolver problemas.
+
+## COMPETÊNCIAS TÉCNICAS
+
+### DESENVOLVIMENTO FRONT-END
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts"/>
 
-**BACK-END E BANCO DE DADOS**
+### DESENVOLVIMENTO BACK-END E BANCO DE DADOS
 
 <img src="https://skillicons.dev/icons?i=nodejs,postgres,supabase"/>
 
-**DESENVOLVIMENTO CRIATIVO**
+### TECNOLOGIAS COMPLEMENTARES
 
 <img src="https://skillicons.dev/icons?i=gsap,threejs,barba"/>
 
+### INFRAESTRUTURA E AMBIENTE DE DESENVOLVIMENTO
+
+<img src="https://skillicons.dev/icons?i=docker"/>
+
+## PROJETOS E EXPERIÊNCIAS PRÁTICAS
+
+Desenvolvimento de projetos independentes com foco na aplicação prática de conhecimentos técnicos, incluindo:
+
+- Construção de interfaces e aplicações web.
+- Desenvolvimento de funcionalidades utilizando JavaScript e TypeScript.
+- Implementação de APIs e serviços com Node.js.
+- Modelagem e integração com bancos de dados relacionais.
+- Utilização de ferramentas para organização e execução de ambientes de desenvolvimento.
+- Criação de experiências digitais interativas.
+
+**Portfólio de projetos:** [github.com/voltronart](https://github.com/voltronart)
+
+## FORMAÇÃO ACADÊMICA
+
+**Ensino Médio Completo**
+
+## ATIVIDADE E CONTRIBUIÇÕES NO GITHUB
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=voltronart&show_icons=true&hide_border=true&bg_color=090909&title_color=C6A15B&icon_color=8B2635&text_color=FFFFFF&locale=pt-br" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltronart&layout=compact&hide_border=true&bg_color=090909&title_color=C6A15B&text_color=FFFFFF&locale=pt-br" height="165"/>
+
+</div>
+
 ---
 
-### `ESTATÍSTICAS DO GITHUB`
+<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=voltronart&show_icons=true&hide_border=true&bg_color=090909&title_color=E62429&icon_color=7C3AED&text_color=FFFFFF&locale=pt-br" height="165"/>
+**DESENVOLVIMENTO CONTÍNUO | APRENDIZADO | INOVAÇÃO**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=voltronart&layout=compact&hide_border=true&bg_color=090909&title_color=E62429&text_color=FFFFFF&locale=pt-br" height="165"/>
-
-<br/>
-
-### `QUALQUER UM PODE USAR A MÁSCARA.`
-
-**ALVES // TERRA-ALVES**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E62429,50:8B0000,100:090909&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2635,50:542532,100:090909&height=110&section=footer" width="100%"/>
 
 </div>
